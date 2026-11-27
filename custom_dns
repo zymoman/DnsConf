@@ -1,4 +1,4 @@
-
+# Gemini
 143.20.64.55 ai.google.dev
 143.20.64.55 aicode.googleapis.com
 143.20.64.55 aida.googleapis.com
@@ -56,3 +56,19 @@
 143.20.64.55 suggestqueries.google.com
 143.20.64.55 waa-pa.clients6.google.com
 143.20.64.55 webchannel-alkalimakersuite-pa.clients6.google.com
+
+#SuperCell
+143.20.64.55 accounts.supercell.com
+143.20.64.55 cdn.id.supercell.com
+143.20.64.55 clashofclans.inbox.supercell.com
+143.20.64.55 game-assets.brawlstarsgame.com
+143.20.64.55 game-assets.clashofclans.com
+143.20.64.55 game-assets.clashroyaleapp.com
+143.20.64.55 game.boombeachgame.com
+143.20.64.55 game.mocogame.com
+143.20.64.55 game.brawlstarsgame.com
+143.20.64.55 game.clashroyaleapp.com
+143.20.64.55 game.squadbustersgame.com
+143.20.64.55 gamea.clashofclans.com
+143.20.64.55 security.id.supercell.com
+143.20.64.55 store.supercell.com
