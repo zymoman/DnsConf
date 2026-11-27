@@ -1,6 +1,6 @@
 ### dns.geohide.ru: hosts file
 # Последнее обновление: 20.10.2026 04:58:44
-# Регион: RU
+# Регион: EU
 
 # AMD
 193.233.112.67 amd.com
@@ -1827,4 +1827,4 @@
 193.233.112.67 www.trimble.com
 159.194.200.33 www.trimble.com
 
-### dns.geohide.ru: end hosts file
+### dns.geohide.ru: end hosts file%
